@@ -1,0 +1,6 @@
+# 원본 소스 이미지 (스프라이트는 index.html에 data URI로 인라인되어 실행에 불필요)
+Gemini_Generated_Image_*.png
+
+# 임시/작업 파일
+*.tmp
+sprites/
